@@ -1,0 +1,41 @@
+django project diroctory structure:-
+---------------------------------------
+
+>demo
+  >demo
+     -__init__.py:  initialization file for a python package
+     -asgi.py:      [asinchronous server gateway interface]
+     -settings.py:  General configuraton file for entire project
+     -urls.py:      projects root url file for mapping urls and ...
+     -wsgi.py:      [web server gateway interface]
+-manage.py: command-line utility file
+
+
+
+
+
+
+py manage.py runserver--used to run a server
+
+
+
+
+
+django application:- module concept of django
+py manage.py startapp<app-name>
+>middleware: special functiond that can act before it hitd the server
+
+django templates
+-------------------
+-DJANGO TEMPLATES ARE RENDERED by a combonent known as ttemplate engine
+-template engine: jinja 2
+-bcs of jinjs 2 we can access special language system called "Django template language"{DTL}
+for scripting insside templates
+
+
+
+-we used post method in addcourse.html at line 37
+  it is used to hide the data in form of url at the top 
+-but when it is post method the input from user get forbiden so v use special 
+  language {%csrtf_token%} so the forbiden problem gets solved
+redirect-is used to re-dierect a page t another page
